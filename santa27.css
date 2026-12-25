@@ -1,0 +1,74 @@
+/* Santa kit styles. The host box (.sntHost) must be position:relative; the logo is drawn after the Santa layer so it stays on top. */
+.sntHost{position:relative}
+.sntHost .snt{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none}
+.sntHost .sntT{position:absolute;overflow:hidden}
+.sntHost .sntB{position:absolute;overflow:hidden}
+.sntHost .sntF{position:absolute;left:var(--x,40%);bottom:0;height:72%;aspect-ratio:40/56;transform:translate3d(0,108%,0)}
+.sntHost .sntB .sntF{bottom:auto;top:0;height:278%;transform:translate3d(0,-102%,0)}
+.sntHost .snt svg{overflow:visible}
+.sntHost .snL1,.sntHost .snL2,.sntHost .snA1,.sntHost .snA2{transform-box:fill-box;transform-origin:50% 8%}
+.sntHost .snBd{transform-box:fill-box;transform-origin:50% 100%}
+.sntHost .snH,.sntHost .snHK{transform-box:fill-box;transform-origin:50% 92%}
+.sntHost .snE,.sntHost .snEK,.sntHost .snPm{transform-box:fill-box;transform-origin:50% 50%}
+.sntHost .sntF svg{transform-origin:50% 100%}
+.sntHost .sntG{position:absolute;left:var(--x,40%);bottom:0;height:72%;aspect-ratio:40/56;transform:translate3d(0,30%,0)}
+.sntHost .sntG i{position:absolute;bottom:-6.5%;width:17%;height:12.5%;border-radius:50% 50% 45% 45%;background:#fff;box-shadow:0 0 0 .6px #9FB3BD}
+.sntHost .sntG i:first-child{left:11%}.sntHost .sntG i:last-child{right:11%}
+.snt[class*="k-"] .snBd{animation:sntBr 1.5s ease-in-out infinite alternate}
+.snt[class*="k-"] .snH{animation:sntSw 2.1s ease-in-out infinite alternate}
+.snt[class*="k-"] .snE{animation:sntBk 2.7s linear infinite}
+.snt[class*="k-"] .snPm{animation:sntPm .95s ease-in-out infinite alternate}
+@keyframes sntBr{to{transform:scale(1.03,1.045)}}
+@keyframes sntSw{from{transform:rotate(-2.2deg)}to{transform:rotate(2.2deg)}}
+@keyframes sntBk{0%,43%,50%,88%,95%,100%{transform:scaleY(1)}46%,47%,91%,92%{transform:scaleY(.08)}}
+@keyframes sntPm{from{transform:translate(-.9px,.3px)}to{transform:translate(.9px,-.5px)}}
+@keyframes sntLeg{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes sntStp{from{translate:0 0}to{translate:0 -5%}}
+.snt.k-a .sntT .sntF{animation:sntA 6.2s ease-in-out 1}.snt.k-a .sntG{animation:sntGa 6.2s ease-in-out 1}.snt.k-a .snEK{animation:sntAe 6.2s ease-in-out 1}.snt.k-a .snHK{animation:sntAh 6.2s ease-in-out 1}.snt.k-a .snBl{animation:sntAb 6.2s linear 1}.snt.k-a .snMo{animation:sntAm 6.2s linear 1}
+@keyframes sntA{0%,6%{transform:translate3d(0,108%,0)}18%{transform:translate3d(0,61%,0)}22%,35%{transform:translate3d(0,57%,0)}43%{transform:translate3d(0,46%,0)}46%{transform:translate3d(0,40%,0)}49%{transform:translate3d(0,46%,0)}54%{transform:translate3d(-5%,52%,0)}58%{transform:translate3d(5%,56%,0)}62%{transform:translate3d(-3%,59%,0)}66%,70%{transform:translate3d(0,60%,0)}77%,84%{transform:translate3d(0,51%,0)}87%{transform:translate3d(0,46%,0)}93%,100%{transform:translate3d(0,108%,0)}}
+@keyframes sntGa{0%{transform:translate3d(0,30%,0)}5%{transform:translate3d(0,-4%,0)}8%,91%{transform:translate3d(0,0%,0)}96%,100%{transform:translate3d(0,30%,0)}}
+@keyframes sntAe{0%,23%,39%,44%,50%,76%,84%,100%{transform:none}27%,30%{transform:translateX(-1.3px)}33%,36%{transform:translateX(1.3px)}45%,48%{transform:scale(1.35)}79%,82%{transform:translateX(1.2px)}}
+@keyframes sntAh{0%,36%,46%,100%{transform:none}42%{transform:rotate(7deg)}54%,66%{transform:rotate(-9deg)}76%{transform:rotate(4deg)}86%{transform:none}}
+@keyframes sntAb{0%,47%{opacity:0}53%,88%{opacity:1}93%,100%{opacity:0}}
+@keyframes sntAm{0%,44%,50%,100%{opacity:0}45%,48%{opacity:1}}
+.snt.k-b .sntT .sntF{animation:sntB 7.2s ease-in-out 1}.snt.k-b .sntT svg{animation:sntBs 7.2s ease-in-out 1}.snt.k-b .sntG{animation:sntGb 7.2s ease-in-out 1}.snt.k-b .snA1{animation:sntB1 7.2s ease-in-out 1}.snt.k-b .snA2{animation:sntB2 7.2s ease-in-out 1}.snt.k-b .snBl{animation:sntBb 7.2s linear 1}.snt.k-b .snEK{animation:sntBe 7.2s ease-in-out 1}.snt.k-b .snMo{animation:sntBm 7.2s linear 1}.snt.k-b .snHK{animation:sntBh 7.2s ease-in-out 1}
+@keyframes sntB{0%,4%{transform:translate3d(0,108%,0)}9%{transform:translate3d(0,90%,0)}15%{transform:translate3d(0,-9%,0)}19%,39%{transform:translate3d(0,0%,0)}42%{transform:translate3d(0,-5%,0)}45%,50%{transform:translate3d(0,0%,0)}70%,77%{transform:translate3d(var(--hx,40%),0%,0)}81%{transform:translate3d(var(--hx,40%),-11%,0)}90%,100%{transform:translate3d(var(--hx,40%),108%,0)}}
+@keyframes sntBs{0%,9%,24%,39%,45%,77%,100%{scale:1 1;rotate:0deg}14%{scale:.9 1.13;rotate:0deg}19%{scale:1.1 .9;rotate:0deg}42%{scale:.95 1.07;rotate:0deg}52%{scale:1 1;rotate:-5deg}58%{scale:1 1;rotate:5deg}64%{scale:1 1;rotate:-5deg}70%{scale:1 1;rotate:3deg}81%{scale:.9 1.12;rotate:0deg}86%{scale:1.06 .94;rotate:0deg}}
+@keyframes sntGb{0%{transform:translate3d(0,30%,0)}5%,11%{transform:translate3d(0,0%,0)}15%,100%{transform:translate3d(0,30%,0)}}
+@keyframes sntB1{0%,45%,74%,100%{transform:none}49%,56%{transform:translate(2.4px,-2.2px) rotate(-132deg)}59%,61%{transform:translate(.6px,-1.2px) rotate(-104deg)}64%,69%{transform:translate(2.4px,-2.2px) rotate(-132deg)}}
+@keyframes sntB2{0%,21%,39%,45%,74%,100%{transform:none}24%,28%,32%,36%{transform:rotate(-156deg)}26%,30%,34%{transform:rotate(-116deg)}49%,56%{transform:translate(-2.4px,-2.2px) rotate(132deg)}59%,61%{transform:translate(-.6px,-1.2px) rotate(104deg)}64%,69%{transform:translate(-2.4px,-2.2px) rotate(132deg)}}
+@keyframes sntBb{0%,42%{opacity:0}47%,84%{opacity:1}90%,100%{opacity:0}}
+@keyframes sntBe{0%,39%,45%,58%,62%,100%{transform:none}41%,43%{transform:scale(1.35)}59%,61%{transform:translateX(1.1px)}}
+@keyframes sntBm{0%,40%,45%,100%{opacity:0}41%,43%{opacity:1}}
+@keyframes sntBh{0%,22%,38%,46%,74%,100%{transform:none}26%,34%{transform:rotate(-7deg)}50%,70%{transform:rotate(-6deg)}}
+.snt.k-c .sntT .sntF{animation:sntC 5.6s ease-in-out 1}.snt.k-c .sntT svg{scale:var(--fl,1) 1;rotate:calc(var(--fl,1)*5deg);animation:sntStp .26s ease-in-out 6 .75s alternate,sntStp .26s ease-in-out 6 3.2s alternate}.snt.k-c .snL1{animation:sntLeg .26s ease-in-out 6 .75s alternate,sntLeg .26s ease-in-out 6 3.2s alternate}.snt.k-c .snL2{animation:sntLeg .26s ease-in-out 6 .75s alternate-reverse,sntLeg .26s ease-in-out 6 3.2s alternate-reverse}.snt.k-c .snA1{animation:sntLeg .26s ease-in-out 6 .75s alternate-reverse,sntLeg .26s ease-in-out 6 3.2s alternate-reverse}.snt.k-c .snA2{animation:sntLeg .26s ease-in-out 6 .75s alternate,sntLeg .26s ease-in-out 6 3.2s alternate}.snt.k-c .snHK{animation:sntCh 5.6s ease-in-out 1}.snt.k-c .snEK{animation:sntCe 5.6s ease-in-out 1}
+@keyframes sntC{0%{transform:translate3d(0,108%,0)}9%{transform:translate3d(0,-7%,0)}13%{transform:translate3d(0,0%,0)}41%,57%{transform:translate3d(calc(var(--rx,120%)*.5),0%,0)}85%{transform:translate3d(var(--rx,120%),0%,0)}89%{transform:translate3d(var(--rx,120%),-9%,0)}97%,100%{transform:translate3d(var(--rx,120%),108%,0)}}
+@keyframes sntCh{0%,42%,57%,100%{transform:none}46%,53%{transform:rotate(calc(var(--fl,1)*-9deg))}}
+@keyframes sntCe{0%,43%,56%,100%{transform:none}46%,48%{transform:scale(1.3)}50%,53%{transform:translateX(calc(var(--fl,1)*-1.2px))}}
+.snt.k-d .sntB .sntF{animation:sntD 4.4s ease-in-out 1}.snt.k-d .snL1{animation:sntDl .62s ease-in-out infinite alternate}.snt.k-d .snL2{animation:sntDl .62s ease-in-out -.31s infinite alternate}
+@keyframes sntD{0%,100%{transform:translate3d(0,-102%,0)}13%{transform:translate3d(0,-70%,0)}17%,84%{transform:translate3d(0,-73%,0)}88%{transform:translate3d(0,-70%,0)}}
+@keyframes sntDl{from{transform:rotate(-17deg)}to{transform:rotate(17deg)}}
+.snt.k-e .sntT .sntF{animation:sntE 5.4s ease-in-out 1}.snt.k-e .sntT svg{animation:sntEs 5.4s ease-in-out 1}.snt.k-e .snA2{animation:sntEa 5.4s ease-in-out 1}.snt.k-e .snSb{animation:sntEb 5.4s linear 1}.snt.k-e .snHK{animation:sntEh 5.4s ease-in-out 1}.snt.k-e .snMo{animation:sntEm 5.4s linear 1}
+@keyframes sntE{0%{transform:translate3d(0,108%,0)}8%{transform:translate3d(0,22%,0)}12%,82%{transform:translate3d(0,28%,0)}84%,88%,92%{transform:translate3d(0,25%,0)}86%,90%{transform:translate3d(0,29%,0)}95%{transform:translate3d(0,23%,0)}100%{transform:translate3d(0,108%,0)}}
+@keyframes sntEs{0%,22%,50%,60%,82%,100%{rotate:0deg}36%{rotate:-9deg}42%{rotate:11deg}68%{rotate:-9deg}74%{rotate:11deg}}
+@keyframes sntEa{0%,22%,52%,58%,84%,100%{transform:none}36%{transform:rotate(-200deg)}41%{transform:rotate(-60deg)}44%{transform:rotate(-40deg)}68%{transform:rotate(-200deg)}73%{transform:rotate(-60deg)}76%{transform:rotate(-40deg)}}
+@keyframes sntEb{0%,7%{opacity:0}9%,40%{opacity:1}41%,53%{opacity:0}55%,72%{opacity:1}73%,100%{opacity:0}}
+@keyframes sntEh{0%,40%,56%,72%,100%{transform:none}45%,52%{transform:rotate(9deg)}77%,83%{transform:rotate(9deg)}}
+@keyframes sntEm{0%,41%,52%,73%,92%,100%{opacity:0}43%,50%{opacity:1}75%,90%{opacity:1}}
+#sntS{position:fixed;left:0;top:0;right:0;bottom:0;pointer-events:none;z-index:4;overflow:hidden}
+#sntS i{position:absolute;display:block;background:#fff;border-radius:46% 54% 50% 58%;box-shadow:0 0 0 1px rgba(150,185,202,.6),inset -1px -2px 0 rgba(196,220,232,.95);will-change:transform;animation:sntFall 3s cubic-bezier(.35,0,.85,.7) 1 both}
+@keyframes sntFall{0%{transform:translate3d(0,0,0) rotate(0);opacity:1}9%{transform:translate3d(calc(var(--dx)*.2),-18px,0) rotate(50deg);opacity:1}90%{opacity:1}100%{transform:translate3d(var(--dx),var(--dy),0) rotate(300deg);opacity:0}}
+/* المشاهد الجديدة (f g h) */
+.sntHost .sntX{position:absolute;overflow:hidden;display:none}
+.snt.k-f .sntX,.snt.k-g .sntX,.snt.k-h .sntX{display:block}
+.snt.k-h .sntX{z-index:2}
+.sntHost .sntW{position:absolute;left:0;top:0;width:100%;height:100%}
+.sntHost .sntW svg{width:100%;height:100%;display:block}
+.snt.k-f .sntW{animation:sntFu 5.2s ease-in-out 1}.snt.k-f .sntW svg{rotate:180deg}.snt.k-f .snA2{animation:sntEa 5.2s ease-in-out 1}.snt.k-f .snHK{animation:sntEh 5.2s ease-in-out 1}.snt.k-f .snL1{animation:sntDl .62s ease-in-out infinite alternate}.snt.k-f .snL2{animation:sntDl .62s ease-in-out -.31s infinite alternate}
+@keyframes sntFu{0%{transform:translate3d(0,-104%,0)}14%{transform:translate3d(0,-36%,0)}19%,34%{transform:translate3d(0,-41%,0)}40%{transform:translate3d(0,-38%,0) rotate(6deg)}48%{transform:translate3d(0,-38%,0) rotate(-6deg)}56%,84%{transform:translate3d(0,-40%,0)}100%{transform:translate3d(0,-104%,0)}}
+.snt.k-g .sntW{animation:sntGs 5.6s ease-in-out 1}.snt.k-g .sntW svg{transform-origin:50% 100%;rotate:-12deg}.snt.k-g .snA2{animation:sntEa 5.6s ease-in-out 1}.snt.k-g .snHK{animation:sntAh 5.6s ease-in-out 1}.snt.k-g .snBl{animation:sntAb 5.6s linear 1}
+@keyframes sntGs{0%{transform:translate3d(-106%,0,0)}13%{transform:translate3d(-12%,0,0)}17%,84%{transform:translate3d(-18%,0,0)}100%{transform:translate3d(-106%,0,0)}}
+.snt.k-h .sntW{animation:sntHi 5s ease-in-out 1}.snt.k-h .snA2{animation:sntEa 5s ease-in-out 1}.snt.k-h .snEK{animation:sntAe 5s ease-in-out 1}.snt.k-h .snMo{animation:sntEm 5s linear 1}
+@keyframes sntHi{0%{transform:translate3d(0,106%,0)}14%{transform:translate3d(0,14%,0)}18%,36%{transform:translate3d(0,20%,0)}42%{transform:translate3d(0,10%,0)}48%,80%{transform:translate3d(0,18%,0)}100%{transform:translate3d(0,106%,0)}}
+@media (prefers-reduced-motion:reduce){.sntHost .snt,#sntS{display:none}}
+@media print{.sntHost .snt,#sntS{display:none}}
